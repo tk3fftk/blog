@@ -21,12 +21,13 @@ export const siteConfig: SiteConfig = {
   author: {
     name: 'Hiroki Takatsuka',
     handle: 'tk3fftk',
-    bio: 'Cat Lover',
+    bio: 'SREをやっています🐈 ときどきセキュリティの帽子も被ります🐈‍⬛ 写真の猫はアルくんといいます。かわいいですね。',
     avatarSrc: '/avatar.jpg',
   },
   socialLinks: {
     twitter: 'https://x.com/tk3fftk',
     github: 'https://github.com/tk3fftk',
+    website: 'https://tk3fftk.dev',
     github_repo: 'https://github.com/tk3fftk/blog',
   },
 };
