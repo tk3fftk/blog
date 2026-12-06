@@ -507,6 +507,19 @@
     "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fzenn.dev"
   },
   {
+    "id": "custom-e8e8785954886fb8",
+    "title": "スマートフォンをGalaxy S21/iPhone SE3からiPhone SE3/Jelly Starにした｜tktktktktktktk",
+    "url": "https://sizu.me/tktktktktktktk/posts/4e4r355ac4ui",
+    "pubDate": "2024-05-04T00:00:00.000Z",
+    "contentSnippet": "2,446字",
+    "postType": "manual",
+    "contentType": "article",
+    "platform": "custom",
+    "sourceName": "sizu.me",
+    "sourceUrl": "https://sizu.me",
+    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fsizu.me"
+  },
+  {
     "id": "zenn-47ade02e7959e28d",
     "title": "tfmigrate と terraform import/removed/moved block の使い分け",
     "url": "https://zenn.dev/primenumber/articles/a0e98542f8da0f",
