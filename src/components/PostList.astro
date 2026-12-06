@@ -4,15 +4,58 @@ import PostCard from './PostCard.astro';
 /**
  * @type {{
  *   posts: import('../types/post').UnifiedPost[];
+ *   filterBySource?: boolean;
  *   initialCount?: number;
  *   incrementCount?: number;
  * }}
  */
-const { posts, initialCount = 24, incrementCount = 24 } = Astro.props;
+const {
+  posts,
+  filterBySource = false,
+  initialCount = 24,
+  incrementCount = 24,
+} = Astro.props;
+/** @param {import('../types/post').UnifiedPost} post */
+const sourceFor = (post) =>
+  post.postType === 'manual' ? 'Others' : post.sourceName;
+const sources = filterBySource
+  ? [...new Set(posts.map(sourceFor))].sort((a, b) =>
+      a === 'Others' ? 1 : b === 'Others' ? -1 : a.localeCompare(b, 'en')
+    )
+  : [];
 const hasMore = posts.length > initialCount;
 ---
 
-<div class="post-list-wrapper" data-increment={incrementCount}>
+<div
+  class="post-list-wrapper"
+  data-initial={initialCount}
+  data-increment={incrementCount}
+>
+  {
+    sources.length > 0 && (
+      <fieldset
+        class="mb-7 flex w-fit max-w-full flex-wrap gap-1 rounded-xl border border-white/10 bg-[#19191d] p-1"
+        data-source-filter
+      >
+        <legend class="sr-only">媒体で絞り込み</legend>
+        {['', ...sources].map((source) => (
+          <label class="cursor-pointer">
+            <input
+              class="peer sr-only"
+              type="radio"
+              name="article-source"
+              value={source}
+              checked={source === ''}
+              aria-controls="post-grid"
+            />
+            <span class="block rounded-lg px-3 py-2 text-sm font-medium text-zinc-400 transition-colors peer-checked:bg-zinc-200 peer-checked:text-zinc-950 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-sky-300 hover:bg-white/5 hover:text-white">
+              {source || 'All'}
+            </span>
+          </label>
+        ))}
+      </fieldset>
+    )
+  }
   {
     posts.length === 0 ? (
       <div class="py-20 text-center text-lg font-medium text-[#d4e7f1]/60">
@@ -30,7 +73,7 @@ const hasMore = posts.length > initialCount;
                 'post-card-item flex h-full flex-col',
                 { hidden: index >= initialCount },
               ]}
-              data-index={index}
+              data-source={filterBySource ? sourceFor(post) : undefined}
             >
               <PostCard post={post} />
             </div>
@@ -54,38 +97,41 @@ const hasMore = posts.length > initialCount;
 </div>
 
 <script>
-  function setupLoadMore() {
-    const wrapper = document.querySelector('.post-list-wrapper');
+  function setupPostList() {
+    const wrapper = document.querySelector<HTMLElement>('.post-list-wrapper');
     if (!wrapper) return;
 
-    const increment = Number(wrapper.getAttribute('data-increment') || '24');
-    const button = document.getElementById('load-more-button');
-    const container = document.getElementById('load-more-container');
-    const hiddenItems = Array.from(
-      document.querySelectorAll('.post-card-item.hidden')
-    );
+    const initial = Number(wrapper.dataset.initial);
+    const increment = Number(wrapper.dataset.increment);
+    const filter = wrapper.querySelector('[data-source-filter]');
+    const cards = wrapper.querySelectorAll<HTMLElement>('.post-card-item');
+    const container = wrapper.querySelector('#load-more-container');
+    let limit = initial;
 
-    if (!button || hiddenItems.length === 0) return;
-
-    button.addEventListener('click', () => {
-      const currentHidden = Array.from(
-        document.querySelectorAll('.post-card-item.hidden')
-      );
-      const toShow = currentHidden.slice(0, increment);
-
-      toShow.forEach((el) => {
-        el.classList.remove('hidden');
-      });
-
-      if (currentHidden.length <= increment) {
-        if (container) {
-          container.style.display = 'none';
-        }
+    function render() {
+      const source =
+        filter?.querySelector<HTMLInputElement>('input:checked')?.value;
+      let matches = 0;
+      for (const card of cards) {
+        const included = !source || card.dataset.source === source;
+        if (included) matches++;
+        card.classList.toggle('hidden', !included || matches > limit);
       }
+      container?.classList.toggle('hidden', matches <= limit);
+    }
+
+    filter?.addEventListener('change', () => {
+      limit = initial;
+      render();
     });
+    wrapper
+      .querySelector('#load-more-button')
+      ?.addEventListener('click', () => {
+        limit += increment;
+        render();
+      });
+    render();
   }
 
-  // Support both standard load and Astro view transitions if used
-  document.addEventListener('DOMContentLoaded', setupLoadMore);
-  document.addEventListener('astro:page-load', setupLoadMore);
+  setupPostList();
 </script>
