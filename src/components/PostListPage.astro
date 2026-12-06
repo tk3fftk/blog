@@ -6,8 +6,8 @@ import PostList from './PostList.astro';
 import { siteConfig } from '../config/site';
 import '../styles/global.css';
 
-/** @type {{ title: string; description: string; posts: import('../types/post').UnifiedPost[] }} */
-const { title, description, posts } = Astro.props;
+/** @type {{ title: string; description: string; filterBySource?: boolean; posts: import('../types/post').UnifiedPost[] }} */
+const { title, description, posts, filterBySource = false } = Astro.props;
 ---
 
 <html lang="ja" class="dark min-h-screen bg-[#111111] text-[#ffffff]">
@@ -37,7 +37,12 @@ const { title, description, posts } = Astro.props;
         <slot name="heading-actions" />
       </div>
       <div class="mt-8 border-t border-[#737d82]/30 pt-8">
-        <PostList posts={posts} initialCount={24} incrementCount={24} />
+        <PostList
+          filterBySource={filterBySource}
+          posts={posts}
+          initialCount={24}
+          incrementCount={24}
+        />
       </div>
     </main>
 
