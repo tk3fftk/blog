@@ -21,7 +21,7 @@ export const siteConfig: SiteConfig = {
   author: {
     name: 'Hiroki Takatsuka',
     handle: 'tk3fftk',
-    bio: 'SREをやっています🐈 ときどきセキュリティの帽子も被ります🐈‍⬛ 写真の猫はアルくんといいます。かわいいですね。',
+    bio: 'SREをやっています🐈 ときどきセキュリティの帽子も被ります🐈‍⬛',
     avatarSrc: '/avatar.jpg',
   },
   socialLinks: {
