@@ -6,6 +6,11 @@ minimumReleaseAge: 4320 # 3 days in minutes
 minimumReleaseAgeExclude:
   - eslint@10.9.0
 overrides:
+  '@cloudflare/vite-plugin@1.53.1>ws': 8.23.1
+  miniflare@5.20260820.0-alpha>ws: 8.23.1
+  svgo@4.1.0>css-what: 8.1.0
+  css-select@6.0.0>css-what: 8.1.0
+  css-select@6.0.0>domutils: 4.1.2
   miniflare@5.20260820.0-alpha>sharp: 0.35.5
   miniflare@5.20260820.0-alpha>undici: 7.30.2
 packages:
