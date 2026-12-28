@@ -22,7 +22,7 @@
     "wrangler:versions-upload": "wrangler versions upload"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.3.2",
+    "@astrojs/cloudflare": "^15.0.0",
     "@astrojs/rss": "^4.0.19",
     "astro": "^7.5.2",
     "rss-parser": "^3.13.0"
