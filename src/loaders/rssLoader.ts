@@ -6,6 +6,7 @@ import Parser from 'rss-parser';
 import type { FeedConfig } from '../data/feeds';
 import type { ManualPostConfig } from '../data/manualPosts';
 import type { UnifiedPost } from '../types/post';
+import { getHostFaviconUrl } from '../utils/favicons';
 import { fetchPageMetadata } from '../utils/pageMetadata';
 
 export interface RssLoaderOptions {
@@ -44,15 +45,6 @@ function normalizeUrl(rawUrl: string): string {
     return urlObj.toString();
   } catch {
     return rawUrl;
-  }
-}
-
-function getFaviconUrl(rawUrl: string): string | undefined {
-  try {
-    const { origin } = new URL(rawUrl);
-    return `https://www.google.com/s2/favicons?sz=32&domain_url=${encodeURIComponent(origin)}`;
-  } catch {
-    return undefined;
   }
 }
 
@@ -192,7 +184,7 @@ export function rssLoader(options: RssLoaderOptions): Loader {
             platform: feed.platform,
             sourceName: feed.name,
             sourceUrl: feed.sourceUrl,
-            faviconUrl: getFaviconUrl(normalizedUrl),
+            faviconUrl: getHostFaviconUrl(normalizedUrl),
           };
 
           const existing = postMap.get(id);
@@ -242,7 +234,7 @@ export function rssLoader(options: RssLoaderOptions): Loader {
           platform: 'custom',
           sourceName: parsedUrl.hostname,
           sourceUrl: parsedUrl.origin,
-          faviconUrl: getFaviconUrl(manualPost.url),
+          faviconUrl: getHostFaviconUrl(manualPost.url),
         };
 
         if (

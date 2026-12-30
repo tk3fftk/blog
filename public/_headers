@@ -1,0 +1,5 @@
+/favicons/*
+  Cache-Control: public, max-age=604800
+
+/avatar-200.jpg
+  Cache-Control: public, max-age=604800
