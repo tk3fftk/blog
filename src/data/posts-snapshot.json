@@ -10,7 +10,7 @@
     "platform": "zenn",
     "sourceName": "Zenn",
     "sourceUrl": "https://zenn.dev/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fzenn.dev"
+    "faviconUrl": "/favicons/zenn.dev.png"
   },
   {
     "id": "zenn-2443fc34b860e7b6",
@@ -23,7 +23,7 @@
     "platform": "zenn",
     "sourceName": "Zenn",
     "sourceUrl": "https://zenn.dev/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fzenn.dev"
+    "faviconUrl": "/favicons/zenn.dev.png"
   },
   {
     "id": "zenn-45d53de5c6e1252b",
@@ -36,7 +36,7 @@
     "platform": "zenn",
     "sourceName": "Zenn",
     "sourceUrl": "https://zenn.dev/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fzenn.dev"
+    "faviconUrl": "/favicons/zenn.dev.png"
   },
   {
     "id": "speakerdeck-dca06fbb8a38ac12",
@@ -49,7 +49,7 @@
     "platform": "speakerdeck",
     "sourceName": "Speaker Deck",
     "sourceUrl": "https://speakerdeck.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fspeakerdeck.com"
+    "faviconUrl": "/favicons/speakerdeck.com.png"
   },
   {
     "id": "speakerdeck-2760790d34058a85",
@@ -62,7 +62,7 @@
     "platform": "speakerdeck",
     "sourceName": "Speaker Deck",
     "sourceUrl": "https://speakerdeck.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fspeakerdeck.com"
+    "faviconUrl": "/favicons/speakerdeck.com.png"
   },
   {
     "id": "note-7d8f367c4e4b5c58",
@@ -75,7 +75,7 @@
     "platform": "note",
     "sourceName": "note",
     "sourceUrl": "https://note.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fnote.com"
+    "faviconUrl": "/favicons/note.com.png"
   },
   {
     "id": "zenn-76afe4e0d144b620",
@@ -88,7 +88,7 @@
     "platform": "zenn",
     "sourceName": "Zenn",
     "sourceUrl": "https://zenn.dev/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fzenn.dev"
+    "faviconUrl": "/favicons/zenn.dev.png"
   },
   {
     "id": "speakerdeck-a6d8fee2f74a400f",
@@ -101,7 +101,7 @@
     "platform": "speakerdeck",
     "sourceName": "Speaker Deck",
     "sourceUrl": "https://speakerdeck.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fspeakerdeck.com"
+    "faviconUrl": "/favicons/speakerdeck.com.png"
   },
   {
     "id": "speakerdeck-dc80a221a32dc621",
@@ -114,7 +114,7 @@
     "platform": "speakerdeck",
     "sourceName": "Speaker Deck",
     "sourceUrl": "https://speakerdeck.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fspeakerdeck.com"
+    "faviconUrl": "/favicons/speakerdeck.com.png"
   },
   {
     "id": "zenn-29cd5ac161b67972",
@@ -127,7 +127,7 @@
     "platform": "zenn",
     "sourceName": "Zenn",
     "sourceUrl": "https://zenn.dev/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fzenn.dev"
+    "faviconUrl": "/favicons/zenn.dev.png"
   },
   {
     "id": "note-364cf3ad7a408310",
@@ -140,7 +140,7 @@
     "platform": "note",
     "sourceName": "note",
     "sourceUrl": "https://note.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fnote.com"
+    "faviconUrl": "/favicons/note.com.png"
   },
   {
     "id": "speakerdeck-5f151cb0498b9c69",
@@ -153,7 +153,7 @@
     "platform": "speakerdeck",
     "sourceName": "Speaker Deck",
     "sourceUrl": "https://speakerdeck.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fspeakerdeck.com"
+    "faviconUrl": "/favicons/speakerdeck.com.png"
   },
   {
     "id": "speakerdeck-46d52d5a5f302a7b",
@@ -166,7 +166,7 @@
     "platform": "speakerdeck",
     "sourceName": "Speaker Deck",
     "sourceUrl": "https://speakerdeck.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fspeakerdeck.com"
+    "faviconUrl": "/favicons/speakerdeck.com.png"
   },
   {
     "id": "zenn-40b33e9321604674",
@@ -179,7 +179,7 @@
     "platform": "zenn",
     "sourceName": "Zenn",
     "sourceUrl": "https://zenn.dev/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fzenn.dev"
+    "faviconUrl": "/favicons/zenn.dev.png"
   },
   {
     "id": "speakerdeck-7af0c025fe13efd3",
@@ -192,7 +192,7 @@
     "platform": "speakerdeck",
     "sourceName": "Speaker Deck",
     "sourceUrl": "https://speakerdeck.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fspeakerdeck.com"
+    "faviconUrl": "/favicons/speakerdeck.com.png"
   },
   {
     "id": "note-1c61fe1917d98e04",
@@ -205,7 +205,7 @@
     "platform": "note",
     "sourceName": "note",
     "sourceUrl": "https://note.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fnote.com"
+    "faviconUrl": "/favicons/note.com.png"
   },
   {
     "id": "speakerdeck-f44a08317c234851",
@@ -218,7 +218,7 @@
     "platform": "speakerdeck",
     "sourceName": "Speaker Deck",
     "sourceUrl": "https://speakerdeck.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fspeakerdeck.com"
+    "faviconUrl": "/favicons/speakerdeck.com.png"
   },
   {
     "id": "zenn-8cf9a4a714e72dcf",
@@ -231,7 +231,7 @@
     "platform": "zenn",
     "sourceName": "Zenn",
     "sourceUrl": "https://zenn.dev/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fzenn.dev"
+    "faviconUrl": "/favicons/zenn.dev.png"
   },
   {
     "id": "note-60d9644c6afccd8d",
@@ -244,7 +244,7 @@
     "platform": "note",
     "sourceName": "note",
     "sourceUrl": "https://note.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fnote.com"
+    "faviconUrl": "/favicons/note.com.png"
   },
   {
     "id": "zenn-53c5e4d6e800cce4",
@@ -257,7 +257,7 @@
     "platform": "zenn",
     "sourceName": "Zenn",
     "sourceUrl": "https://zenn.dev/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fzenn.dev"
+    "faviconUrl": "/favicons/zenn.dev.png"
   },
   {
     "id": "custom-b476c77eed5b9634",
@@ -270,7 +270,7 @@
     "platform": "custom",
     "sourceName": "sre-magazine.net",
     "sourceUrl": "https://sre-magazine.net",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fsre-magazine.net"
+    "faviconUrl": "/favicons/sre-magazine.net.png"
   },
   {
     "id": "note-24f27ddc03dc998d",
@@ -283,7 +283,7 @@
     "platform": "note",
     "sourceName": "note",
     "sourceUrl": "https://note.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fnote.com"
+    "faviconUrl": "/favicons/note.com.png"
   },
   {
     "id": "speakerdeck-614f3fbddf5f2d06",
@@ -296,7 +296,7 @@
     "platform": "speakerdeck",
     "sourceName": "Speaker Deck",
     "sourceUrl": "https://speakerdeck.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fspeakerdeck.com"
+    "faviconUrl": "/favicons/speakerdeck.com.png"
   },
   {
     "id": "note-8d4cbc96e770506e",
@@ -309,7 +309,7 @@
     "platform": "note",
     "sourceName": "note",
     "sourceUrl": "https://note.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fnote.com"
+    "faviconUrl": "/favicons/note.com.png"
   },
   {
     "id": "note-621c21814124a590",
@@ -322,7 +322,7 @@
     "platform": "note",
     "sourceName": "note",
     "sourceUrl": "https://note.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fnote.com"
+    "faviconUrl": "/favicons/note.com.png"
   },
   {
     "id": "note-548a8eb2acbd9563",
@@ -335,7 +335,7 @@
     "platform": "note",
     "sourceName": "note",
     "sourceUrl": "https://note.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fnote.com"
+    "faviconUrl": "/favicons/note.com.png"
   },
   {
     "id": "speakerdeck-d58b724f4477a28d",
@@ -348,7 +348,7 @@
     "platform": "speakerdeck",
     "sourceName": "Speaker Deck",
     "sourceUrl": "https://speakerdeck.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fspeakerdeck.com"
+    "faviconUrl": "/favicons/speakerdeck.com.png"
   },
   {
     "id": "zenn-3511519201b81b83",
@@ -361,7 +361,7 @@
     "platform": "zenn",
     "sourceName": "Zenn",
     "sourceUrl": "https://zenn.dev/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fzenn.dev"
+    "faviconUrl": "/favicons/zenn.dev.png"
   },
   {
     "id": "speakerdeck-4d0e19c41da8eb37",
@@ -374,7 +374,7 @@
     "platform": "speakerdeck",
     "sourceName": "Speaker Deck",
     "sourceUrl": "https://speakerdeck.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fspeakerdeck.com"
+    "faviconUrl": "/favicons/speakerdeck.com.png"
   },
   {
     "id": "note-7a25d355f7642bd1",
@@ -387,7 +387,7 @@
     "platform": "note",
     "sourceName": "note",
     "sourceUrl": "https://note.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fnote.com"
+    "faviconUrl": "/favicons/note.com.png"
   },
   {
     "id": "zenn-94faacc70a7f88a5",
@@ -400,7 +400,7 @@
     "platform": "zenn",
     "sourceName": "Zenn",
     "sourceUrl": "https://zenn.dev/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fzenn.dev"
+    "faviconUrl": "/favicons/zenn.dev.png"
   },
   {
     "id": "custom-a663307b0680d614",
@@ -413,7 +413,7 @@
     "platform": "custom",
     "sourceName": "lounge.primenumber.com",
     "sourceUrl": "https://lounge.primenumber.com",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Flounge.primenumber.com"
+    "faviconUrl": "/favicons/default.svg"
   },
   {
     "id": "custom-7f969305590fa701",
@@ -426,7 +426,7 @@
     "platform": "custom",
     "sourceName": "findy-tools.io",
     "sourceUrl": "https://findy-tools.io",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Ffindy-tools.io"
+    "faviconUrl": "/favicons/findy-tools.io.png"
   },
   {
     "id": "zenn-99e45509149c8c5d",
@@ -439,7 +439,7 @@
     "platform": "zenn",
     "sourceName": "Zenn",
     "sourceUrl": "https://zenn.dev/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fzenn.dev"
+    "faviconUrl": "/favicons/zenn.dev.png"
   },
   {
     "id": "speakerdeck-67c86124a3f41d1c",
@@ -452,7 +452,7 @@
     "platform": "speakerdeck",
     "sourceName": "Speaker Deck",
     "sourceUrl": "https://speakerdeck.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fspeakerdeck.com"
+    "faviconUrl": "/favicons/speakerdeck.com.png"
   },
   {
     "id": "custom-7db59658c943e7a5",
@@ -465,7 +465,7 @@
     "platform": "custom",
     "sourceName": "sre-magazine.net",
     "sourceUrl": "https://sre-magazine.net",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fsre-magazine.net"
+    "faviconUrl": "/favicons/sre-magazine.net.png"
   },
   {
     "id": "speakerdeck-e16aefb1fc65ed5d",
@@ -478,7 +478,7 @@
     "platform": "speakerdeck",
     "sourceName": "Speaker Deck",
     "sourceUrl": "https://speakerdeck.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fspeakerdeck.com"
+    "faviconUrl": "/favicons/speakerdeck.com.png"
   },
   {
     "id": "note-01cfb8cc3e421162",
@@ -491,7 +491,7 @@
     "platform": "note",
     "sourceName": "note",
     "sourceUrl": "https://note.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fnote.com"
+    "faviconUrl": "/favicons/note.com.png"
   },
   {
     "id": "zenn-b20c5133965dc9cd",
@@ -504,7 +504,7 @@
     "platform": "zenn",
     "sourceName": "Zenn",
     "sourceUrl": "https://zenn.dev/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fzenn.dev"
+    "faviconUrl": "/favicons/zenn.dev.png"
   },
   {
     "id": "custom-e8e8785954886fb8",
@@ -517,7 +517,7 @@
     "platform": "custom",
     "sourceName": "sizu.me",
     "sourceUrl": "https://sizu.me",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fsizu.me"
+    "faviconUrl": "/favicons/sizu.me.png"
   },
   {
     "id": "zenn-47ade02e7959e28d",
@@ -530,7 +530,7 @@
     "platform": "zenn",
     "sourceName": "Zenn",
     "sourceUrl": "https://zenn.dev/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fzenn.dev"
+    "faviconUrl": "/favicons/zenn.dev.png"
   },
   {
     "id": "note-e4c8ba2cb0e06e4c",
@@ -543,7 +543,7 @@
     "platform": "note",
     "sourceName": "note",
     "sourceUrl": "https://note.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fnote.com"
+    "faviconUrl": "/favicons/note.com.png"
   },
   {
     "id": "note-6eccbb8607616aef",
@@ -556,7 +556,7 @@
     "platform": "note",
     "sourceName": "note",
     "sourceUrl": "https://note.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fnote.com"
+    "faviconUrl": "/favicons/note.com.png"
   },
   {
     "id": "note-593d9b48c6623919",
@@ -569,7 +569,7 @@
     "platform": "note",
     "sourceName": "note",
     "sourceUrl": "https://note.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fnote.com"
+    "faviconUrl": "/favicons/note.com.png"
   },
   {
     "id": "zenn-0bfcb98a91009ecf",
@@ -582,7 +582,7 @@
     "platform": "zenn",
     "sourceName": "Zenn",
     "sourceUrl": "https://zenn.dev/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fzenn.dev"
+    "faviconUrl": "/favicons/zenn.dev.png"
   },
   {
     "id": "speakerdeck-a7245138f9b4c465",
@@ -595,7 +595,7 @@
     "platform": "speakerdeck",
     "sourceName": "Speaker Deck",
     "sourceUrl": "https://speakerdeck.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fspeakerdeck.com"
+    "faviconUrl": "/favicons/speakerdeck.com.png"
   },
   {
     "id": "speakerdeck-3b61d1d3fa62620d",
@@ -608,7 +608,7 @@
     "platform": "speakerdeck",
     "sourceName": "Speaker Deck",
     "sourceUrl": "https://speakerdeck.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fspeakerdeck.com"
+    "faviconUrl": "/favicons/speakerdeck.com.png"
   },
   {
     "id": "zenn-bc9e6f08b0e85a40",
@@ -621,7 +621,7 @@
     "platform": "zenn",
     "sourceName": "Zenn",
     "sourceUrl": "https://zenn.dev/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fzenn.dev"
+    "faviconUrl": "/favicons/zenn.dev.png"
   },
   {
     "id": "zenn-b6b4dfb300af8895",
@@ -634,7 +634,7 @@
     "platform": "zenn",
     "sourceName": "Zenn",
     "sourceUrl": "https://zenn.dev/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fzenn.dev"
+    "faviconUrl": "/favicons/zenn.dev.png"
   },
   {
     "id": "note-71d23394a6136fc9",
@@ -647,7 +647,7 @@
     "platform": "note",
     "sourceName": "note",
     "sourceUrl": "https://note.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fnote.com"
+    "faviconUrl": "/favicons/note.com.png"
   },
   {
     "id": "speakerdeck-5fa7395514a9ca62",
@@ -659,7 +659,7 @@
     "platform": "speakerdeck",
     "sourceName": "Speaker Deck",
     "sourceUrl": "https://speakerdeck.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fspeakerdeck.com"
+    "faviconUrl": "/favicons/speakerdeck.com.png"
   },
   {
     "id": "qiita-6957d814139325fd",
@@ -672,7 +672,7 @@
     "platform": "qiita",
     "sourceName": "Qiita",
     "sourceUrl": "https://qiita.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fqiita.com"
+    "faviconUrl": "/favicons/qiita.com.png"
   },
   {
     "id": "custom-22b4ad5428fc6a5c",
@@ -685,7 +685,7 @@
     "platform": "custom",
     "sourceName": "cdcon2020.sched.com",
     "sourceUrl": "https://cdcon2020.sched.com",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fcdcon2020.sched.com"
+    "faviconUrl": "/favicons/cdcon2020.sched.com.png"
   },
   {
     "id": "qiita-98e742281f4c3c09",
@@ -698,7 +698,7 @@
     "platform": "qiita",
     "sourceName": "Qiita",
     "sourceUrl": "https://qiita.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fqiita.com"
+    "faviconUrl": "/favicons/qiita.com.png"
   },
   {
     "id": "note-024e178b067fe25d",
@@ -711,7 +711,7 @@
     "platform": "note",
     "sourceName": "note",
     "sourceUrl": "https://note.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fnote.com"
+    "faviconUrl": "/favicons/note.com.png"
   },
   {
     "id": "qiita-277df259c59b17db",
@@ -724,7 +724,7 @@
     "platform": "qiita",
     "sourceName": "Qiita",
     "sourceUrl": "https://qiita.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fqiita.com"
+    "faviconUrl": "/favicons/qiita.com.png"
   },
   {
     "id": "qiita-7945d2b2d89d13fa",
@@ -737,6 +737,6 @@
     "platform": "qiita",
     "sourceName": "Qiita",
     "sourceUrl": "https://qiita.com/tk3fftk",
-    "faviconUrl": "https://www.google.com/s2/favicons?sz=32&domain_url=https%3A%2F%2Fqiita.com"
+    "faviconUrl": "/favicons/qiita.com.png"
   }
 ]

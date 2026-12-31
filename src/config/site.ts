@@ -22,7 +22,7 @@ export const siteConfig: SiteConfig = {
     name: 'Hiroki Takatsuka',
     handle: 'tk3fftk',
     bio: 'SREをやっています🐈 ときどきセキュリティの帽子も被ります🐈‍⬛',
-    avatarSrc: '/avatar.jpg',
+    avatarSrc: '/avatar-200.jpg',
   },
   socialLinks: {
     twitter: 'https://x.com/tk3fftk',
